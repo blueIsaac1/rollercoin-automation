@@ -1,0 +1,9 @@
+# Dependencias do ambiente local (Python 3.14).
+# hunterstile-bot/requirements.txt fica como esta (referencia); Pillow 10.2 nao tem wheel para 3.14.
+numpy
+Pillow>=11
+pyautogui
+pynput
+keyboard
+requests
+colorama
