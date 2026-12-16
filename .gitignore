@@ -1,0 +1,77 @@
+# =============================================================================
+# RollerCoin Automation - .gitignore
+# =============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+var/
+sdist/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment & secrets - NUNCA commitar estes arquivos
+.env
+.env.local
+.env.*.local
+token.txt
+token.txt.example
+config.json
+config.example.json
+*.key
+*.pem
+
+# Logs
+*.log
+logs/
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# RollerCoin bot specific - arquivos gerados em runtime
+game_config.json*
+Routine_config.py*
+activity_log.json
+potential_actions.json
+
+# Releases / builds
+*.exe
+dist/
+
+# Código de terceiros (clonados para referência, não versionar)
+
+# Node (se aplicável no futuro)
+node_modules/
+package-lock.json

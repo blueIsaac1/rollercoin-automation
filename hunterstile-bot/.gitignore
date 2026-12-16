@@ -1,0 +1,17 @@
+# File di cache Python
+*.pyc
+__pycache__/
+
+game_config.json
+Routine_config.py
+
+video_tags.json
+
+# Build output
+build/
+dist/
+*.spec
+venv/
+debug/tokenblaster/
+debug/flappyrocket/
+*.ico
