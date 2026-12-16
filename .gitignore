@@ -44,9 +44,7 @@ Thumbs.db
 .env.local
 .env.*.local
 token.txt
-token.txt.example
 config.json
-config.example.json
 *.key
 *.pem
 
